@@ -1,4 +1,7 @@
 ## Accessing in console command with config in config/web.php
+
+ /basic/commands/MailboxController.php
+
 <pre>
  <?php
     /**
