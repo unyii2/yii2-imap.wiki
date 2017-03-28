@@ -1,4 +1,6 @@
-<?php
+## Accessing in console command with config in config/web.php
+<pre>
+ <?php
     /**
      * @link http://www.yiiframework.com/
      * @copyright Copyright (c) 2008 Yii Software LLC
@@ -35,3 +37,4 @@
             }
         }
     }
+</pre>
